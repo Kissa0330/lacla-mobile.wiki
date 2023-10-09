@@ -5,3 +5,11 @@ Welcome to the lacla-mobile wiki!
 
 # タスク
 [Github Project](https://github.com/users/Kissa0330/projects/1/views/1?layout=board)
+
+# Branchの切り方
+**1 Issue 1 Branch**
+## 大まかな区分
+master, release, develop, feature, hotfixに分ける
+
+## 具体的な命名規則
+`feature/$Githubのユーザー名/$やること#$Issue番号`
